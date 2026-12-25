@@ -1,0 +1,21 @@
+name: Complexity Ratchet
+
+on:
+  workflow_dispatch: # allows manual triggering
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref && github.ref || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  complexity:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v6
+      - name: Check complexity budget
+        run: python3 scripts/check-complexity.py

@@ -73,6 +73,11 @@ scripts/check-complexity.py --update   # accept the current tree
 scripts/check-complexity.py --top 20   # worst offenders
 ```
 
+`scripts/complexity-ratchet.workflow.yml` is the GitHub Actions job that runs the
+check; it sits in `scripts/` rather than `.github/workflows/` because pushing
+workflow files needs a token with the `workflow` scope. Copy it to
+`.github/workflows/complexity-ratchet.yml` to switch it on.
+
 `scripts/complexity-budget.json` snapshots decision points per file and per
 function (files ≥ 300, functions ≥ 40). It only ratchets down. Do not run
 `--update` to make a failing PR pass; run it after a change that genuinely
