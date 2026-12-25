@@ -10,8 +10,8 @@
    "sloc": 1651
   },
   "common/common.cpp": {
-   "decisions": 474,
-   "sloc": 1922
+   "decisions": 500,
+   "sloc": 1998
   },
   "common/jinja/value.cpp": {
    "decisions": 374,
@@ -1376,9 +1376,9 @@
    "sloc": 222
   },
   "tools/quantize/quantize.cpp::llama_quantize": {
-   "decisions": 63,
+   "decisions": 64,
    "line": 393,
-   "sloc": 243
+   "sloc": 246
   },
   "tools/server/server-chat.cpp::server_chat_convert_anthropic_to_oai": {
    "decisions": 61,
@@ -1437,8 +1437,8 @@
   }
  },
  "totals": {
-  "file_decisions": 50033,
+  "file_decisions": 50059,
   "files": 67,
-  "function_decisions": 23262
+  "function_decisions": 23263
  }
 }
